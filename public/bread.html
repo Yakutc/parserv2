@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Слой — пекарня</title>
+    <link rel="stylesheet" href="/demos.css" />
+    <script defer src="/demos.js"></script>
+  </head>
+  <body class="bake">
+    <main class="pan">
+      <div class="pastry"></div>
+      <header>
+        <strong class="logo">Слой<i>.</i></strong
+        ><span>Пекарня в переулке</span
+        ><button class="outline" id="basket">
+          Коробка &nbsp; <b id="count">0</b>
+        </button>
+      </header>
+      <section class="oven">
+        <div class="caption"><i></i> Свежая партия каждый день в 8 утра</div>
+        <h1><span>Ещё</span> <em>тёплые.</em></h1>
+        <p>
+          Круассаны на сливочном масле.<br />От первого замеса до хрустящей
+          корочки — два дня.
+        </p>
+        <button class="cream" id="menu">
+          Собрать коробку
+          <span
+            ><svg
+              viewBox="0 0 24 24"
+              width="17"
+              height="17"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              style="vertical-align: middle"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M6 5H19V18" /></svg
+          ></span>
+        </button>
+      </section>
+      <svg class="seal" viewBox="0 0 170 170" aria-hidden="true">
+        <defs>
+          <path
+            id="ring"
+            d="M85,85m-60,0a60,60 0 1,1 120,0a60,60 0 1,1 -120,0"
+          />
+        </defs>
+        <circle cx="85" cy="85" r="80" fill="none" stroke="currentColor" />
+        <circle cx="85" cy="85" r="49" fill="none" stroke="currentColor" />
+        <text fill="currentColor" font-size="12" letter-spacing="3.3">
+          <textPath href="#ring">
+            СЛОЙ ✶ РУЧНАЯ РАБОТА ✶ СЛОЙ ✶ ПЕКАРНЯ ✶
+          </textPath>
+        </text>
+        <path
+          d="M53 106Q44 98 52 76L65 92Z M54 70L70 60L77 86L68 90Z M74 58Q85 54 96 58L92 85H78Z M100 60L116 70L102 90L94 86Z M118 76Q126 98 117 106L105 92Z"
+          fill="currentColor"
+        />
+      </svg>
+      <footer>
+        <span>Демо-проект</span><span>Выпечка до последнего круассана</span>
+      </footer>
+    </main>
+    <dialog>
+      <div class="line">
+        <strong class="logo">Коробка</strong
+        ><button id="close" aria-label="Закрыть">×</button>
+      </div>
+      <div id="list"></div>
+      <div class="line"><b>Итого</b><strong id="sum">0 ₽</strong></div>
+      <button id="copy">Скопировать заказ</button
+      ><small>Демо пекарни. Заказ можно скопировать, отправка отключена.</small>
+    </dialog>
+  </body>
+</html>
